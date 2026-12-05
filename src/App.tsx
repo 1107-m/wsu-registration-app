@@ -374,7 +374,7 @@ function App() {
                       {!course.prerequisiteMet && <div className="prereq-note"><Icon name="warning" size={17} /> Prerequisite required — review before adding</div>}
                     </div>
                     <div className="course-actions">
-                      <div><b>{course.credits}</b><span>credits</span></div>
+                      <div><b>{course.credits}</b><span style={{ fontSize: "16px" }}>credits</span></div>
                       <button className="button secondary" onClick={() => openDetails(course)}>Course details</button>
                       <button className={`button ${isSelected ? 'selected' : 'primary'}`} disabled={isSelected} onClick={() => addCourse(course)}>
                         {isSelected ? <><Icon name="check" size={17} /> Added</> : 'Add course'}
